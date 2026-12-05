@@ -7,7 +7,7 @@ name = "Loops"
 description.en = "Federated short video sharing platform"
 description.fr = "Plateforme fédérée de partage de vidéos courtes"
 
-version = "1.0.0-beta.15~ynh5"
+version = "1.0.0-beta.15~ynh6"
 
 maintainers = ["Papa Dragon", "grossermensch"]
 
@@ -90,8 +90,8 @@ ram.runtime = "350M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/joinloops/loops-server/archive/fd924bd9ca9492c77bbb4ddfd2c5a68dac0a45f3.zip"
-    sha256 = "814e2fd621548c72b7af26b2c3468bccba8104217def5e34b3f206b47a32cc6b"
+    url = "https://github.com/joinloops/loops-server/archive/08aa89a2f81fa4b17e71b5a5d4de1a1979aec50b.zip"
+    sha256 = "86ba1bec922d5b0f5a07945865d78f58a89033b91840626a19b5ce0dd99596ff"
 
     [resources.sources.redisbloom]
     url = "https://github.com/RedisBloom/RedisBloom/archive/refs/tags/v8.0.8.zip"
